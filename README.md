@@ -22,7 +22,7 @@ Medi Home is a Java-based web application developed to simplify hospital managem
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/your-repository-name.git
+https://github.com/Vaishnavi151420/Hospital-Management-System.git
 ```
 
 Import the project into Eclipse using **File → Import → Existing Maven Projects**.
